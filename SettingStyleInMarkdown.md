@@ -16,6 +16,13 @@ Warning |	.notice--warning | オレンジ
 Success |	.notice--success | 緑
 Danger |	.notice--danger |　赤
 
+
+上記クラスを、どのケースで、どう使い分けるかは、ガイドラインが必要だと思います。
+
+## サンプル
+
+[救援物資のページ](https://cheerup-ehime.github.io/rescuesupply/)にサンプルとしてハイライトさせてます。
+
 ## 色味の例
 
 ![](https://i.gyazo.com/3da3020f9bdb6cd2b986821184619f76.png)
