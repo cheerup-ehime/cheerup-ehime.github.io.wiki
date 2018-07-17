@@ -5,7 +5,8 @@
 [こちら](https://mmistakes.github.io/minimal-mistakes/docs/utility-classes/)の**Notice**の記法を使うことで、記事の文章をハイライトできます。
 
 1. 文を書く
-2. 文の最後に{: .notiece--XXXX}を書く
+2. 文を\*\*で囲む
+3. 文の最後に{: .notiece--XXXX}を書く
 
 タイプ | Class | ハイライト色
 --- | --- | ---
@@ -16,6 +17,11 @@ Warning |	.notice--warning | オレンジ
 Success |	.notice--success | 緑
 Danger |	.notice--danger |　赤
 
+## 書き方
+
+```
+- **ここはハイライトされます**{: .notice-primary}
+```
 
 上記クラスを、どのケースで、どう使い分けるかは、ガイドラインが必要だと思います。
 
