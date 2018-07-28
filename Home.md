@@ -8,7 +8,7 @@
 
 
 - [チアアップ愛媛インセプションデッキ](https://cheerupehime.slack.com/files/UBPFBBHL7/FBXT1BMEE/cheerup-ehime-deck)
-##過去経過ログまとめ
+## 過去経過ログまとめ
 ### ミーティングログ
 - [ミーティングログ20180724](Meeting20180724)
 - [ミーティングログ20180715](Meeting20180715)
