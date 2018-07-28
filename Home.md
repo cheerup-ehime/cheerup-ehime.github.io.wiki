@@ -6,3 +6,5 @@
 - [Markdownのテーブルについて](TableAsMarkdown)
 ## ミーティングログ
 - [ミーティングログ20180715](Meeting20180715)
+## Facebookメッセンジャー上でのやりとりまとめ
+-
