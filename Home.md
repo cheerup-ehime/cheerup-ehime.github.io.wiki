@@ -7,7 +7,7 @@
 ## 『チアアップ愛媛』の方向性について
 
 
-- [チアアップ愛媛インセプションデッキ](https://docs.google.com/presentation/d/1ps_YuYxBdBYVIRnnVg0j81GUA3eF2mw-whoYsZRbaK4/)
+- [チアアップ愛媛インセプションデッキ（Googleプレゼンテーション）](https://docs.google.com/presentation/d/1ps_YuYxBdBYVIRnnVg0j81GUA3eF2mw-whoYsZRbaK4/)
 ## 過去経過ログまとめ
 ### ミーティングログ
 - [ミーティングログ20180724](Meeting20180724)
