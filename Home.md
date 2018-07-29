@@ -10,6 +10,7 @@
 - [ニュースサイト]()
 
 ## 記事の作成・編集について
+- [Google Drive共有ファイル](https://drive.google.com/drive/folders/1cZyEYUhZP0wn5z1Z0mfqKSdDwqW90CGV)
 - [Githubを使おう！](LetsUseGithub)
 - [記事中のスタイル指定について](SettingStyleInMarkdown)
 - [最終更新日表示について](ModifiedDateHighlight)
