@@ -4,6 +4,11 @@
 
 - [チアアップえひめとは？](AboutCheerUpEhime)
 
+## 最新情報の入手
+- [Facebookのキーマン](KeymanOnFacebook)
+- [各公式情報サイト](OfficialNewSites)
+- [ニュースサイト]()
+
 ## 記事の作成・編集について
 - [Githubを使おう！](LetsUseGithub)
 - [記事中のスタイル指定について](SettingStyleInMarkdown)
