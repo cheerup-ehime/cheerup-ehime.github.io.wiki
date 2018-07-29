@@ -5,6 +5,7 @@
 - [チアアップえひめとは？](AboutCheerUpEhime)
 
 ## 記事の作成・編集について
+- [Githubを使おう！](LetsUseGithub)
 - [記事中のスタイル指定について](SettingStyleInMarkdown)
 - [最終更新日表示について](ModifiedDateHighlight)
 - [Markdownのテーブルについて](TableAsMarkdown)
