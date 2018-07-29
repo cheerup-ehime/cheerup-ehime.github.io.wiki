@@ -1,5 +1,9 @@
 # CheerUP! Ehime Wiki
 
+## チアアップえひめのコンセプト・目的について
+
+- [チアアップえひめとは？](AboutCheerUpEhime)
+
 ## 記事編集について
 - [記事中のスタイル指定について](SettingStyleInMarkdown)
 - [最終更新日表示について](ModifiedDateHighlight)
