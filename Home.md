@@ -12,10 +12,14 @@
 ## 被災地支援したい人の思考分析
 - [被災地支援したい人のフローを考える](ThinkingAndActionFlowForSupporter)
 
+## Githubを使う
+- [デザイナーもGithubを使おう！](LetsUseGithub)
+- [Githubを使う時の便利ツール](UsefulToolsForGithub)
+
+
 ## 記事の作成・編集について
 - [記事の作成・タイトル・本文について](WritingArticle)
 - [Google Drive共有ファイル](https://drive.google.com/drive/folders/1cZyEYUhZP0wn5z1Z0mfqKSdDwqW90CGV)
-- [Githubを使おう！](LetsUseGithub)
 - [記事中のスタイル指定について](SettingStyleInMarkdown)
 - [最終更新日表示について](ModifiedDateHighlight)
 - [Markdownのテーブルについて](TableAsMarkdown)
