@@ -3,6 +3,10 @@
 ## 大洲市
 
 ## 西予市
+- [稲田美和さん（カラオケbarえんのママ）](https://www.facebook.com/hokkori.miwa3)
+- [熊谷 琢磨さん（フローラルクマガイ）](https://www.facebook.com/profile.php?id=100004102298626)
+- [宮河 真由子さん（老舗旅館みやま荘）](https://www.facebook.com/mayuko.nakano.18)
+- [NAGOMI（町唯一のおしゃれカフェ）](https://www.facebook.com/nagomisc/)
 
 ## 宇和島市
 
