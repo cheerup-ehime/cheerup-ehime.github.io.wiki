@@ -12,6 +12,9 @@
 ## 被災地支援したい人の思考分析
 - [被災地支援したい人のフローを考える](ThinkingAndActionFlowForSupporter)
 
+## 吉田町・自立分散協調型ボランティアネットワーク構想
+- [自律分散型ボランティアネットワーク](DistributedAutonomyGroup)
+
 ## Githubを使う
 - [デザイナーもGithubを使おう！](LetsUseGithub)
 - [Githubを使う時の便利ツール](UsefulToolsForGithub)
