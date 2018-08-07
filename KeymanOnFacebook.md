@@ -11,4 +11,10 @@
 ## 宇和島市
 
 - [槙野さん](https://www.facebook.com/youko.makino)
+  - 立間の救援隊
 - [佐久保さん](https://www.facebook.com/akemi.sakubo)
+  - チームサクボ
+- [渡部さん](https://www.facebook.com/takeshi.watanabe.16)
+  - 奥南の地域おこし協力隊
+- [瀬川さん](https://www.facebook.com/eita.segawa)
+  - ユナイテッドアース
