@@ -17,4 +17,6 @@
 - [渡部さん](https://www.facebook.com/takeshi.watanabe.16)
   - 奥南の地域おこし協力隊
 - [瀬川さん](https://www.facebook.com/eita.segawa)
-  - ユナイテッドアース
+  - ユナイテッドアースで活動している
+- [佐々木さん](https://www.facebook.com/nobuo.sasaki.378)
+  - 宇和島市議会議員。三間の惨状を訴えている。
